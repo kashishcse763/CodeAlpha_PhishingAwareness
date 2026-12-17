@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phishing Awareness Training</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Phishing Awareness Training</h1>
+        <p>Think Before You Click!</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#phishing">About Phishing</a>
+        <a href="#signs">Warning Signs</a>
+        <a href="#safety">Safety Tips</a>
+        <a href="#quiz">Quiz</a>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <h2>Stay Safe in the Digital World</h2>
+            <p>
+                Learn how to identify phishing emails, recognize
+                fake websites, and protect your personal information.
+            </p>
+            <a class="button" href="#phishing">Start Learning</a>
+        </section>
+
+        <section id="phishing">
+            <h2>What Is Phishing?</h2>
+            <p>
+                Phishing is a cyberattack in which criminals pretend
+                to be trusted people or organizations to steal passwords,
+                bank details, or other sensitive information.
+            </p>
+            <h3>Common Types of Phishing</h3>
+            <ul>
+                <li>Email phishing</li>
+                <li>SMS phishing (smishing)</li>
+                <li>Voice phishing (vishing)</li>
+                <li>Fake websites and login pages</li>
+            </ul>
+        </section>
+
+        <section id="signs">
+            <h2>Warning Signs of Phishing</h2>
+            <div class="cards">
+                <article class="card">
+                    <h3>Urgent Messages</h3>
+                    <p>Messages that threaten account closure
+                    or demand immediate action.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Suspicious Links</h3>
+                    <p>Unexpected links or website addresses
+                    that imitate trusted organizations.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Unknown Senders</h3>
+                    <p>Unexpected emails from unfamiliar or
+                    misleading sender addresses.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Requests for Secrets</h3>
+                    <p>Messages asking for passwords, OTPs,
+                    or banking information.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="example">
+            <h2>Example of a Phishing Email</h2>
+            <div class="email-example">
+                <p><strong>From:</strong> security@example.invalid</p>
+                <p><strong>Subject:</strong> Urgent! Your account will be blocked</p>
+                <p>
+                    Your account has a problem. Click the link below
+                    immediately to verify your password.
+                </p>
+                <p class="warning">
+                    Warning: This fictional example uses an invalid
+                    domain. Never follow unexpected login links.
+                </p>
+            </div>
+            <p>
+                <strong>Red flags:</strong> Urgent language, a request
+                for a password, and an unexpected verification link.
+            </p>
+        </section>
+
+        <section id="safety">
+            <h2>How to Stay Safe</h2>
+            <ul>
+                <li>Verify the sender before responding.</li>
+                <li>Check website addresses carefully.</li>
+                <li>Never share passwords or OTPs.</li>
+                <li>Use multi-factor authentication.</li>
+                <li>Keep your browser and software updated.</li>
+                <li>Report suspicious messages to the appropriate team.</li>
+            </ul>
+        </section>
+
+        <section id="quiz">
+            <h2>Test Your Knowledge</h2>
+            <p id="question">A message asks you to share your OTP urgently. What should you do?</p>
+
+            <div class="quiz-options">
+                <button onclick="checkAnswer(0)">Share the OTP</button>
+                <button onclick="checkAnswer(1)">Do not share it; verify independently</button>
+                <button onclick="checkAnswer(2)">Forward it to friends</button>
+            </div>
+
+            <p id="feedback" aria-live="polite"></p>
+            <p id="score">Score: 0</p>
+            <button id="nextButton" onclick="nextQuestion()" hidden>
+                Next Question
+            </button>
+        </section>
+    </main>
+
+    <footer>
+        <p>CodeAlpha Cyber Security Project | Task 2</p>
+        <p>Phishing Awareness Training</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
